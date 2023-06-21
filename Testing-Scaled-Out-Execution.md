@@ -35,6 +35,7 @@ Terminal 2 - Remote node
 ```
 
 Terminal 2 - Remote node
+
 Edit the IP of the local node in criu-dsm/criu-3.15/dsm_client/config.h
 ```
 cd criu-dsm/criu-3.15/dsm_client;
