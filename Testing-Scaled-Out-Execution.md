@@ -34,7 +34,7 @@ Terminal 2 - Remote node
 ~/criu-dsm/restorer.sh 1 
 ```
 
-Terminal 2 - Remote node
+Terminal 3 - Remote node
 
 Edit the IP of the local node in criu-dsm/criu-3.15/dsm_client/config.h
 ```
