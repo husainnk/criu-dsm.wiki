@@ -38,10 +38,6 @@ qemu-system-x86_64 -smp 4 -M q35 -device qemu-xhci,id=xhci -m 4G -enable-kvm  -k
 
 ```
 
-KERNEL=${IMAGE_PATH}/bzImage
-IMAGE_1=${IMAGE_PATH}/buster.img
-IMAGE_2=${IMAGE_PATH}/buster_2.img
-
 DSM Client VM
 
 ```
