@@ -1,10 +1,10 @@
 This page explains the procedure to setup virtual machines for scaled-out execution across two x86-VMs
 
-####[Step 1] Download VMs
+#### [Step 1] Download VMs
 Download the images from [Googe Drive](https://drive.google.com/drive/folders/1BfCZDS3k7ZkkNWMKKnL-Rzun-WyROo0x?usp=sharing).
 Unzip and note the path of the images folder
 
-####[Step 2] Setup Tap Network 
+#### [Step 2] Setup Tap Network 
 
 Replace wlx6c5ab0385cfb with your WLAN interface
 ```
@@ -20,7 +20,7 @@ sudo iptables -t nat -A POSTROUTING -o wlx6c5ab0385cfb -j MASQUERADE
 sudo sh -c "echo 1 > /proc/sys/net/ipv4/ip_forward"
 ```
 
-####[Step 3] Launch VMs
+#### [Step 3] Launch VMs
 
 DSM Server VM
 ```
@@ -54,7 +54,7 @@ qemu-system-x86_64 -smp 4 -M q35 -device qemu-xhci,id=xhci -m 4G -enable-kvm  -k
 
 ```
 
-####[Step 4] Login into VMs using SSH
+#### [Step 4] Login into VMs using SSH
 
 Update your host with .ssh/config file by adding these configurations.
 
