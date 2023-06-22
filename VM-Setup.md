@@ -1,6 +1,8 @@
 This page explains the procedure to setup virtual machines for scaled-out execution across two x86-VMs
 
 #### [Step 1] Download VMs
+Download the images from [Googe Drive](https://drive.google.com/drive/folders/1BfCZDS3k7ZkkNWMKKnL-Rzun-WyROo0x?usp=sharing).
+Unzip and note the path of the images folder
 
 #### [Step 2] Setup Tap Network 
 
@@ -25,7 +27,7 @@ IMAGE_PATH=<Image Directory Path>
 
 KERNEL=${IMAGE_PATH}/bzImage
 IMAGE_1=${IMAGE_PATH}/buster.img
-IMAGE_2=${IMAGE_PATH}/buster.img
+IMAGE_2=${IMAGE_PATH}/buster_2.img
 
 # Launch first VM (username: root)
 qemu-system-x86_64 -smp 4 -M q35 -device qemu-xhci,id=xhci -m 4G -enable-kvm  -kernel $KERNEL -append "root=/dev/sda ro console=ttyS0" -hda ${IMAGE_1} -no-reboot -nographic   -net nic,macaddr=00:da:bc:de:00:13 -net tap,ifname=tap0
