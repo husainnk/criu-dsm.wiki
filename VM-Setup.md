@@ -1,5 +1,16 @@
 This page explains the procedure to setup virtual machines for scaled-out execution across two x86-VMs
 
+```
+ QEMU VM #1                  QEMU VM #2
+┌───────────┐               ┌───────────┐
+│           │ TAP interface │           │
+│DSM-Server ├<─────────────>┤ DSM-Client│
+│           │               │           │
+└───────────┘               └───────────┘
+ 10.0.1.100                  10.2.1.100
+
+```
+
 #### [Step 1] Download VMs
 Download the images from [Googe Drive](https://drive.google.com/drive/folders/1BfCZDS3k7ZkkNWMKKnL-Rzun-WyROo0x?usp=sharing).
 Unzip and note the path of the images folder
