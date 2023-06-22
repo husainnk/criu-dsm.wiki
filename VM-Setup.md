@@ -1,6 +1,8 @@
 This page explains the procedure to setup virtual machines for scaled-out execution across two x86-VMs
 
-##### Setup Tap Network 
+##### [Step 1] Download VMs
+
+##### [Step 2] Setup Tap Network 
 
 Replace wlx6c5ab0385cfb with your WLAN interface
 ```
@@ -16,7 +18,7 @@ sudo iptables -t nat -A POSTROUTING -o wlx6c5ab0385cfb -j MASQUERADE
 sudo sh -c "echo 1 > /proc/sys/net/ipv4/ip_forward"
 ```
 
-Launch VMs
+##### [Step 3] Launch VMs
 
 ```
 IMAGE_PATH=<Image Directory Path>
