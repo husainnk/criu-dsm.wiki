@@ -22,12 +22,12 @@ sudo sh -c "echo 1 > /proc/sys/net/ipv4/ip_forward"
 
 ####[Step 3] Launch VMs
 
+DSM Server VM
 ```
 IMAGE_PATH=<Image Directory Path>
 
 KERNEL=${IMAGE_PATH}/bzImage
 IMAGE_1=${IMAGE_PATH}/buster.img
-IMAGE_2=${IMAGE_PATH}/buster_2.img
 
 # Launch first VM (username: root)
 qemu-system-x86_64 -smp 4 -M q35 -device qemu-xhci,id=xhci -m 4G -enable-kvm  -kernel $KERNEL -append "root=/dev/sda ro console=ttyS0" -hda ${IMAGE_1} -no-reboot -nographic   -net nic,macaddr=00:da:bc:de:00:13 -net tap,ifname=tap0
@@ -38,10 +38,25 @@ qemu-system-x86_64 -smp 4 -M q35 -device qemu-xhci,id=xhci -m 4G -enable-kvm  -k
 
 ```
 
+KERNEL=${IMAGE_PATH}/bzImage
+IMAGE_1=${IMAGE_PATH}/buster.img
+IMAGE_2=${IMAGE_PATH}/buster_2.img
+
+DSM Client VM
+
+```
+IMAGE_PATH=<Image Directory Path>
+
+KERNEL=${IMAGE_PATH}/bzImage
+IMAGE_2=${IMAGE_PATH}/buster_2.img
+
+qemu-system-x86_64 -smp 4 -M q35 -device qemu-xhci,id=xhci -m 4G -enable-kvm  -kernel $KERNEL -append "root=/dev/sda ro console=ttyS0" -hda ${IMAGE_2} -no-reboot -nographic   -net nic,macaddr=00:da:bc:de:02:11 -net tap,ifname=tap1
+
+```
 
 ####[Step 4] Login into VMs using SSH
 
-Update your .ssh/config file by adding these configurations
+Update your host with .ssh/config file by adding these configurations.
 
 ```
 Host dsm_server
