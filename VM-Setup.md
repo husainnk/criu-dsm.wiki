@@ -118,7 +118,7 @@ Terminal #3 - dsm_server
 
 Initiate the scaled-out execution. After this command, you can then see the thread 2 resuming its execution in Terminal #1.
 ```
-DUMP=1 ; ~/criu-dsm/scripts/dsm_dump_transform.sh  dsm_write;
+DUMP=1 ; ~/criu-dsm/scripts/dsm_dump_transform.sh  dsm_write dsm_client
 ```
 
 
