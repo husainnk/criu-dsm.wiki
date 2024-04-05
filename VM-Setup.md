@@ -12,7 +12,7 @@ This page explains the procedure to setup virtual machines for scaled-out execut
 ```
 
 #### [Step 1] Download VMs
-Download the images from [Googe Drive](https://drive.google.com/drive/folders/1BfCZDS3k7ZkkNWMKKnL-Rzun-WyROo0x?usp=sharing).
+Download the images from [Googe Drive](https://drive.google.com/file/d/1M1FLp0GHaH6IihHLI4k-yB8XmhfSYiFI/view?usp=sharing).
 Unzip and note the path of the images folder
 
 #### [Step 2] Setup Tap Network 
